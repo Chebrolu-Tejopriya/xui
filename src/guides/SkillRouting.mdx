@@ -1,0 +1,8 @@
+import { Meta, Markdown } from '@storybook/addon-docs/blocks';
+import content from '../../docs/guides/skill-routing.md?raw';
+
+{/* Render the canonical guide; resolve repository-relative skill links for the hosted docs. */}
+
+<Meta title="Guides/Skill Routing" />
+
+<Markdown>{content.replaceAll('../../.claude/skills/', 'https://github.com/Chebrolu-Tejopriya/xui/blob/main/.claude/skills/')}</Markdown>

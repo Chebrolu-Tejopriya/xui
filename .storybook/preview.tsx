@@ -48,7 +48,7 @@ const preview: Preview = {
         // Guides read in an order, not an alphabet: you install before you use.
         const GUIDE_ORDER = [
           'Introduction', 'Installation', 'Usage', 'Choosing Components',
-          'Figma to Code', 'For Agents', 'Generating UI', 'Status', 'FAQ',
+          'Figma to Code', 'For Agents', 'Skill Routing', 'Generating UI', 'Status', 'FAQ',
           'Contributing',
         ];
         const STORY_ORDER = {

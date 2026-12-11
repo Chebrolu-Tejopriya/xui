@@ -128,6 +128,23 @@ rather than building it.
 Read them at the start of a session. When you are corrected, add one:
 `capture-learning` has the format.
 
+### Choosing the next skill
+
+For broad or ambiguous requests, start with
+[Skill Routing](https://xui-five.vercel.app/?path=/docs/guides-skill-routing--docs).
+It defines when to use each of the nine repository skills, required inputs,
+expected outputs and the conditions for moving to another skill. It also covers
+overlapping workflows, missing context and direct lookups that need no skill.
+
+The agent selects and reads the relevant skill, then re-evaluates the next step
+when evidence changes. This is an agent-readable guide; Jev and an automated
+selector are not integrated. The guide includes evaluation cases for assessing
+a future selector before adopting it.
+
+The [canonical routing guide](https://github.com/Chebrolu-Tejopriya/xui/blob/main/docs/guides/skill-routing.md)
+is rendered directly in Storybook. The nine-skill catalog describes this repo;
+the consumer package still ships only the three skills listed above.
+
 ### If you would rather read the contract directly
 
 Both generated files are importable:
