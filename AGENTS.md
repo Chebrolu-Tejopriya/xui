@@ -21,6 +21,11 @@ not relitigate it.
 
 When you are corrected, add one. The `capture-learning` skill has the format.
 
+For broad or ambiguous requests, use the [skill routing guide](./docs/guides/skill-routing.md)
+to select the next workflow. It defines each skill's inputs, outputs and handoffs.
+Read the selected `SKILL.md` before acting; direct lookups and ordinary fixes may
+need no skill. Re-evaluate the route when new evidence changes the task.
+
 ## The MCP server
 
 This repo configures XUI's own MCP server for Claude Code (`.mcp.json`), Cursor
